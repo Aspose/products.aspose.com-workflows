@@ -17,6 +17,7 @@ jobs:
           #- sharepoint
           - python-net
           - python-java
+          - python-native
           - php-java
           #- family
           #- jasperreports
